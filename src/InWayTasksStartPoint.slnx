@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Common/Common.csproj" Id="aeb01571-c782-4ff3-8bd5-7460569a1b6a" />
+  <Project Path="InWayTasks.Api/InWayTasks.Api.csproj" Id="e4a6c782-ca2b-420c-b0ca-ada4c3dc144e" />
+  <Project Path="InWayTasks.Application/InWayTasks.Application.csproj" Id="9180da90-f45e-44d5-966d-04406ca8e57a" />
+  <Project Path="InWayTasks.Domain/InWayTasks.Domain.csproj" Id="691693f2-774a-4c5a-8d9f-af403a591619" />
+  <Project Path="InWayTasks.Infrastructure/InWayTasks.Infrastructure.csproj" Id="167dc9f3-b2ed-4e62-943f-eed87e81dc61" />
+</Solution>
